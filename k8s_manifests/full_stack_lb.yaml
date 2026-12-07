@@ -1,4 +1,3 @@
----
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -11,8 +10,7 @@ metadata:
 spec:
   ingressClassName: alb
   rules:
-    - host: k8s-workshop-mainlb-7f430e3450-350058994.us-west-2.elb.amazonaws.com
-      http:
+    - http:
         paths:
           - path: /api
             pathType: Prefix

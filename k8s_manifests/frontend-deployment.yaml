@@ -23,11 +23,11 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: public.ecr.aws/u1o8l9k6/three-tier-frontend:latest
+        image: 274197532294.dkr.ecr.ap-south-1.amazonaws.com/three-tier-frontend:latest
         imagePullPolicy: Always
         env:
           - name: REACT_APP_BACKEND_URL
-            value: "http://k8s-workshop-mainlb-7f430e3450-822386880.us-east-1.elb.amazonaws.com/api/tasks" 
+            value: "/api/tasks" 
         ports:
         - containerPort: 3000
        
